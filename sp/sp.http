@@ -1,0 +1,6 @@
+@sp_HostAddress = http://localhost:5118
+
+GET {{sp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
